@@ -1,0 +1,99 @@
+body,
+.nav-links {
+    background-color: #0D0D0D;
+}
+
+nav {
+    left: -337px;
+}
+
+.links li {
+    position: relative;
+    top: 300px;
+}
+
+.loader {
+  width: 60px;
+  height: 60px;
+  border: 8px solid #eee;
+  border-top: 8px solid #d64123;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes l4 {
+    0% {
+        -webkit-mask: conic-gradient(#0000 0, #000 0)
+    }
+
+    16.67% {
+        -webkit-mask: conic-gradient(#0000 60deg, #000 0)
+    }
+
+    33.33% {
+        -webkit-mask: conic-gradient(#0000 120deg, #000 0)
+    }
+
+    50% {
+        -webkit-mask: conic-gradient(#0000 180deg, #000 0)
+    }
+
+    66.67% {
+        -webkit-mask: conic-gradient(#0000 240deg, #000 0)
+    }
+
+    83.33% {
+        -webkit-mask: conic-gradient(#0000 300deg, #000 0)
+    }
+
+    100% {
+        -webkit-mask: conic-gradient(#0000 360deg, #000 0)
+    }
+}
+
+a {
+    color: white;
+}
+
+.footer-nav {
+    max-width: 80%;
+}
+
+.logo img {
+    width: 50px;
+}
+
+.meal,
+.Bars {
+    cursor: pointer;
+}
+
+.layer {
+    background-color: #f9f6f6ca;
+    transition: 0.5s;
+    top: 100%;
+    overflow: hidden;
+}
+
+.meal:hover .layer {
+    top: 0;
+}
+
+
+.area {
+    cursor: pointer;
+}
+
+.btn {
+    cursor: default;
+}
+
+:not(.btn-check)+.btn:active {
+    border-color: transparent;
+}
